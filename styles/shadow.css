@@ -1,0 +1,28 @@
+.blog1 {
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  width: 300px;
+  margin: 20px;
+}
+.blog2 {
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  width: 300px;
+  margin: 20px;
+}
+.blog3 {
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  width: 300px;
+  margin: 20px;
+}
+.blog4 {
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  width: 300px;
+  margin: 20px;
+}
+#header {
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.3);
+  background-image: url(citlali-jelous.png);
+  height: 1000px;
+  background-repeat: no-repeat;
+  /* background-size: cover; */
+  background-position: top-center;
+}
